@@ -1,49 +1,52 @@
-# 👋 Hi, I'm Sandeep Reddy – Senior Software Engineer
+# 👋 Hi, I'm Sandeep Reddy – Senior Full-Stack & AI-Native Engineer
 
-I'm a full-stack engineer obsessed with building scalable systems, intelligent applications, and products that actually work. Over the past 6 years, I've gone deep on **TypeScript**, **React**, **Node.js**, and **Python** — shipping everything from high-performance e-commerce platforms to autonomous AI agent orchestration systems.
+I'm a senior engineer who can **bootstrap an entire application from zero across every layer of the stack** — from data models, transactional storage, and high-throughput backends to native desktop/mobile apps, web UIs, and **AI-native multi-agent workflows**. Over the past 6 years, I've gone deep on **TypeScript**, **React**, **Node.js**, **Python**, **Rust**, and **Kotlin** — shipping everything from scalable commerce and data systems to ultra-fast native tools and autonomous agent orchestration.
 
-My sweet spot? **Owning systems end-to-end** — from designing rock-solid database schemas and backend flows to crafting delightful UIs. I think in terms of data integrity, performance, and long-term maintainability, not just feature delivery.
+My sweet spot? **End-to-end ownership** — architecting reliable data layers, eliminating concurrency bugs, squeezing out real native performance, and directing AI agent workflows with strict verification and engineering discipline.
 
-> **Open to Work (Remote):** Looking for remote software engineering roles building **high-performance, scalable applications**, **agentic workflows**, and **cross-platform / native experiences** across web, mobile, desktop, and cloud platforms.
+> **Open to Work (Remote):** Looking for remote senior roles building **high-performance, scalable applications**, **AI-native solutions & agentic / multi-agent workflows**, and **cross-platform / native experiences** across web, Android, desktop, and cloud platforms.
 
 ---
 
 ## 🛠 What I Work With
 
-**Languages:** JavaScript · TypeScript · Python · Solidity · CSS
+**Languages:** TypeScript · JavaScript · Python · Rust · Kotlin · Solidity · CSS
 
-**Frontend:** React · React Native · Next.js · Tailwind · Radix UI · shadcn/ui
+**Client & Native:** React · Next.js · React Native · Tauri v2 · Jetpack Compose (M3) · Tailwind · Radix UI · shadcn/ui
 
-**Backend:** Node.js · Express · FastAPI · PostgreSQL · MongoDB · Redis
+**Backend & Data:** Node.js · Express · FastAPI · PostgreSQL · MongoDB · Redis · Room DB (SQLite) · Firestore · Cloudflare R2
+
+**AI-Native & Agentic:** LangGraph · LangChain · MCP · Multi-Agent / Swarm Orchestration · AI-Assisted Engineering · STT/LLM Pipelines (Groq, OpenAI, Sarvam AI, Ollama) · ML Pipelines
 
 **Web3 & Smart Contracts:** Solidity · Hardhat · Ethers.js · Chainlink
 
-**DevOps & Infrastructure:** Docker · CI/CD · Git workflows
+**DevOps & Quality:** Docker · CI/CD · Git workflows · Jest · RTL · Vitest · Pytest · Deterministic testing
 
-**APIs & Data:** REST · GraphQL · tRPC · WebSockets · SQL/NoSQL
-
-**Testing & Quality:** Jest · RTL · Pytest · Deterministic testing
-
-**AI/ML:** LangGraph · LangChain · MCP · Generative AI · ML Pipelines · Agentic Orchestration
+**APIs & Contracts:** REST · GraphQL · tRPC · WebSockets · SQL/NoSQL · Data modeling
 
 ---
 
 ## 💼 What I've Built
 
-### **Full-Stack E-Commerce at Scale** [`Smart-shop`](https://github.com/sandeep97reddy/Smart-shop)
-Built a production-grade e-commerce platform handling real payments, international commerce, and ML-driven recommendations. Owned everything from **Next.js 15 + React 19** frontends to **MongoDB** schemas, **Stripe/PayPal** integrations, and **realtime interaction tracking**. Added agentic AI for smart order management.
+### **Rapid Text — Ultra-Lightweight Native AI Dictation** [`rapid-text`](https://github.com/sandeep97reddy/rapid-text)
+Built a cross-platform (Windows, macOS, Linux) native AI dictation and voice-notes engine with a **~3.85 MB installer (~90× smaller than ~320 MB Electron alternatives)** and **~0% idle CPU**. Audio capture, DSP filtering, VAD chunking, STT dispatch, LLM cleanup, and OS keystroke synthesis all run on a **100% native Rust hot-path** with decoupled multi-provider STT & LLM engines (Groq, OpenAI, Sarvam AI, plus fully offline local Whisper + Ollama) and zero telemetry.
 
-*Tech: Next.js, TypeScript, MongoDB, Stripe/PayPal, NextAuth, Real-time tracking*
+*Tech: Rust, Tauri v2, React, TypeScript, Whisper, Ollama, Sarvam AI*
+
+### **ShankaRavam — Offline-First Native Android App** [`shankaravam`](https://github.com/sandeep97reddy/shankaravam)
+Shipped a production native Android app for temple and festival committees to record donations, track expenses with receipts, and broadcast live Telugu announcements over Bluetooth horn speakers. Built **100% offline-first** on Room DB (**<10 ms local SQLite commits**), featuring dual-engine voice (offline Android `te-IN` TTS + cached Sarvam AI cloud TTS), a **non-destructive audit-logged ledger**, PDF/CSV/WhatsApp exports, and optional zero-cost team sync via Firebase Firestore and Cloudflare R2.
+
+*Tech: Kotlin 2.0+, Jetpack Compose (M3), Room DB (SQLite), Firebase Firestore, Cloudflare R2, Sarvam AI*
 
 ### **Autonomous AI Software Engineering Team** [`software-agentic-team`](https://github.com/sandeep97reddy/software-agentic-team)
-Designed and shipped a multi-agent AI orchestration system that **plans, codes, tests, and reviews software autonomously**. The system enforces the **"Builder-as-Architect" philosophy** — design first, then atomic execution via specialized agents with bounded autonomy, built to minimize hallucinations and prevent infinite loops.
+Designed and shipped an AI-native multi-agent orchestration system that **plans, codes, tests, and reviews software autonomously**. Enforces the **"Builder-as-Architect" philosophy** — design first, then atomic execution via specialized agents with bounded autonomy, persistent state machines, and deterministic sandboxing built to minimize hallucinations and prevent infinite loops.
 
 *Tech: LangGraph, LangChain, Python, Pydantic, FastAPI, LangSmith tracing, PostgreSQL, Docker*
 
-### **Privacy-First Mobile Expense Tracker** [`Paisa Track`](https://github.com/sandeep97reddy/expense-tracker)
-Built a premium expense tracking app with **absolute privacy** — your data never leaves your device. Features include a built-in **UPI QR scanner** that automatically extracts payee details, **biometric app lock**, encrypted local storage, and buttery-smooth animations. Shipped for Android via EAS.
+### **Full-Stack E-Commerce at Scale** [`Smart-shop`](https://github.com/sandeep97reddy/Smart-shop)
+Built a production-grade e-commerce platform handling real payments, international commerce, and ML-driven recommendations. Owned everything from **Next.js 15 + React 19** frontends to **MongoDB** schemas, **Stripe/PayPal** integrations, and **realtime interaction tracking**.
 
-*Tech: React Native, Expo, TypeScript, Zustand, React Native MMKV, Reanimated, NativeWind*
+*Tech: Next.js 15, React 19, TypeScript, MongoDB, Stripe/PayPal, NextAuth, Real-time tracking*
 
 ---
 
@@ -54,56 +57,56 @@ Built a premium expense tracking app with **absolute privacy** — your data nev
 - **`mcp-use/mcp-use`** — Open PRs [#3347](https://github.com/mcp-use/mcp-use/pull/3347) (OAuth proxy consent page identity) and [#3354](https://github.com/mcp-use/mcp-use/pull/3354) (Claude resource domain validation).
 - **`traceroot-ai/traceroot-cli`** — Open PRs [#388](https://github.com/traceroot-ai/traceroot-cli/pull/388) (non-finite JSON baseline matching) and [#393](https://github.com/traceroot-ai/traceroot-cli/pull/393) (Windows `.cmd` shim resolution).
 - **`thirdweb-dev/docs`** — Merged [PR #1111](https://github.com/thirdweb-dev/docs/pull/1111) clarifying `useContractRead` usage.
+- **Security Research & Responsible Disclosure** — Identified **10+ security and hardening issues** across **`PostHog/posthog-js`**, **`Infisical/infisical`**, **`traceroot-cli`**, and **`mcp-use`**, reported privately via Bugcrowd VDP, GitHub Security Advisories, and direct maintainer email (unpatched details kept confidential).
 
 ---
 
 ## 🎯 What Drives Me
 
-**Correctness over Speed** – I'll spend the extra time eliminating data race conditions, enforcing transactional safety, and designing APIs that don't lie.
+**Full-Stack Bootstrapping & Data Integrity** – Whether standing up a greenfield product or hardening a high-traffic backend, I own every layer — schema design, transactional safety, race-condition elimination, API contracts, and client performance.
 
-**Systems Thinking** – Backend performance bottlenecks? Frontend bundle bloat? Crypto gas optimization? I think across the entire stack.
+**AI-Native Engineering & Guided Multi-Agent Workflows** – I use AI extensively as a force multiplier — architecting **agentic workflows**, orchestrating **multi-agent / multi-swarm development loops**, and pairing fast iteration with strict human verification, deterministic tests, and tight scoping.
 
-**Building Intelligent Agents** – Static apps are boring. I'm fascinated by **autonomous workflows, self-correcting systems, and agentic AI** that actually plan and execute tasks reliably.
+**Native Performance Over Bloat** – If a desktop dictation engine can run in ~3.85 MB with ~0% idle CPU in Rust, or an Android ledger can commit offline in <10 ms, I'll build it right instead of shipping heavyweight wrappers.
 
-**Shipping with Confidence** – I believe in strong typing, comprehensive testing, clean architecture, and observability from day one.
+**Shipping with Confidence** – Strong typing, reproducible tests, clean architecture, security awareness, and observability from day one.
 
 ---
 
 ## 📊 A Few Highlights
 
-✨ **Eliminated data race conditions** in a high-traffic monolith backend by pushing transactional safety down to atomic database operations.
+✨ **Shipped ~90× smaller native AI tooling** (`Rapid Text`: ~3.85 MB Rust/Tauri installer vs. ~320 MB Electron competitors, ~0% idle CPU).
 
-✨ **Designed deterministic, testable AI workflows** using LangGraph state machines that avoid the classic "hallucination cascade" trap.
+✨ **Built offline-first native Android software** (`ShankaRavam`: Kotlin + Compose + Room DB `<10 ms` local commits, non-destructive audit ledger, dual-engine Telugu TTS).
 
-✨ **Built privacy-first mobile apps** with React Native that deliver seamless experiences across web and mobile — no cloud, no tracking.
+✨ **Bootstrapped deterministic multi-agent AI systems** using LangGraph state machines and bounded autonomy to avoid hallucination cascades and runaway loops.
 
-✨ **Shipped production dapps** leveraging Solidity smart contracts, Chainlink automation, and Web3 tooling for secure on-chain logic.
+✨ **Eliminated data race conditions** in a high-traffic backend by pushing transactional safety down to atomic database operations.
 
-✨ **ML-driven recommendation pipelines** that analyze user interactions and improve accuracy without overfitting.
+✨ **Shipped production dapps & ML pipelines** spanning Solidity/Chainlink smart contracts and real-time recommendation systems.
 
 ---
 
 ## 💻 Current Obsessions
 
-- **Agentic AI & LangGraph** – How do we design multi-agent systems that don't hallucinate? How do we enforce bounded autonomy?
-- **Distributed Data Systems** – Trade-offs in consistency, scalability, and latency. Hadoop. Solr. Large-scale analytics.
-- **TypeScript Everywhere** – Strong typing as a productivity multiplier, not overhead.
-- **Developer Experience** – APIs that are boring in the best way. Clear contracts. Minimal surprises.
+- **AI-Native Systems & Multi-Agent Swarms** – Bounded autonomy, evaluation loops, MCP tooling, and reliable human-guided agent workflows.
+- **Distributed & Data-Intensive Systems** – Consistency, scalability, latency trade-offs, and high-throughput analytics (PostgreSQL, Redis, Hadoop, Solr).
+- **Native Cross-Platform Performance** – Rust/Tauri desktop engines, Kotlin/Compose Android apps, and strongly typed TypeScript web clients.
+- **Security & Correctness** – Auditing auth boundaries, SSRF/redirect flows, concurrency races, and state machines before code hits production.
 
 ---
 
 ## 🚀 Let's Build Something
 
 I'm actively looking for **remote** opportunities. If you're working on:
-- High-performance, scalable applications that stay correct under load
-- Agentic workflows or multi-agent AI orchestration
-- Cross-platform or native apps across web, mobile, and desktop
-- Full-stack features from database to delightful UI
-- Crypto or Web3 products
+- High-performance, scalable applications or data-intensive backends you want built right from the ground up
+- AI-native products, agentic workflows, or multi-agent orchestration systems
+- Cross-platform or native apps across web, Android, and desktop (TypeScript, Rust, Kotlin)
+- Full-stack systems spanning schema design, APIs, security, and polished UIs
 
 ...I'm interested. Reach out.
 
 ---
 
 **Portfolio:** [my-portfolio-sepia-alpha.vercel.app](https://my-portfolio-sepia-alpha.vercel.app/) · **LinkedIn:** [in/sandeepr12](https://www.linkedin.com/in/sandeepr12/) · **Email:** sandeep.starliteinfo@gmail.com  
-**Vibe:** Building systems that scale. Shipping with confidence. Always learning.
+**Vibe:** Building AI-native systems that scale. Shipping native performance. Always learning.
