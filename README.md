@@ -4,6 +4,8 @@ I'm a full-stack engineer obsessed with building scalable systems, intelligent a
 
 My sweet spot? **Owning systems end-to-end** — from designing rock-solid database schemas and backend flows to crafting delightful UIs. I think in terms of data integrity, performance, and long-term maintainability, not just feature delivery.
 
+> **Open to Work (Remote):** Looking for remote software engineering roles building **high-performance, scalable applications**, **agentic workflows**, and **cross-platform / native experiences** across web, mobile, desktop, and cloud platforms.
+
 ---
 
 ## 🛠 What I Work With
@@ -22,7 +24,7 @@ My sweet spot? **Owning systems end-to-end** — from designing rock-solid datab
 
 **Testing & Quality:** Jest · RTL · Pytest · Deterministic testing
 
-**AI/ML:** LangGraph · LangChain · Generative AI · ML Pipelines · Agentic Orchestration
+**AI/ML:** LangGraph · LangChain · MCP · Generative AI · ML Pipelines · Agentic Orchestration
 
 ---
 
@@ -34,14 +36,24 @@ Built a production-grade e-commerce platform handling real payments, internation
 *Tech: Next.js, TypeScript, MongoDB, Stripe/PayPal, NextAuth, Real-time tracking*
 
 ### **Autonomous AI Software Engineering Team** [`software-agentic-team`](https://github.com/sandeep97reddy/software-agentic-team)
-Designed and shipped a multi-agent AI orchestration system that **plans, codes, tests, and reviews software autonomously**. The system enforces the **"Builder-as-Architect" philosophy** — design first, then atomic execution via specialized agents with bounded autonomy. Zero hallucinations. Zero infinite loops.
+Designed and shipped a multi-agent AI orchestration system that **plans, codes, tests, and reviews software autonomously**. The system enforces the **"Builder-as-Architect" philosophy** — design first, then atomic execution via specialized agents with bounded autonomy, built to minimize hallucinations and prevent infinite loops.
 
 *Tech: LangGraph, LangChain, Python, Pydantic, FastAPI, LangSmith tracing, PostgreSQL, Docker*
 
-### **Privacy-First Mobile Expense Tracker** [`Paisa Tracker`](https://github.com/sandeep97reddy/expense-tracker)
+### **Privacy-First Mobile Expense Tracker** [`Paisa Track`](https://github.com/sandeep97reddy/expense-tracker)
 Built a premium expense tracking app with **absolute privacy** — your data never leaves your device. Features include a built-in **UPI QR scanner** that automatically extracts payee details, **biometric app lock**, encrypted local storage, and buttery-smooth animations. Shipped for Android via EAS.
 
 *Tech: React Native, Expo, TypeScript, Zustand, React Native MMKV, Reanimated, NativeWind*
+
+---
+
+## 🌐 Open Source Contributions
+
+- **`PostHog/posthog-js`** — Merged [PR #6399](https://github.com/PostHog/posthog-js/pull/6399) fixing `SiteApps` duplicate setup, listener stacking, and stuck buffering edge cases in the browser SDK (with regression tests); also reported [#6392](https://github.com/PostHog/posthog-js/issues/6392) (`Object.prototype` operator lookup), resolved upstream.
+- **`Infisical/infisical`** — Open PRs [#10867](https://github.com/Infisical/infisical/pull/10867) (auth cookie path clearing) and [#10869](https://github.com/Infisical/infisical/pull/10869) (cross-tab theme storage sync).
+- **`mcp-use/mcp-use`** — Open PRs [#3347](https://github.com/mcp-use/mcp-use/pull/3347) (OAuth proxy consent page identity) and [#3354](https://github.com/mcp-use/mcp-use/pull/3354) (Claude resource domain validation).
+- **`traceroot-ai/traceroot-cli`** — Open PRs [#388](https://github.com/traceroot-ai/traceroot-cli/pull/388) (non-finite JSON baseline matching) and [#393](https://github.com/traceroot-ai/traceroot-cli/pull/393) (Windows `.cmd` shim resolution).
+- **`thirdweb-dev/docs`** — Merged [PR #1111](https://github.com/thirdweb-dev/docs/pull/1111) clarifying `useContractRead` usage.
 
 ---
 
@@ -82,16 +94,16 @@ Built a premium expense tracking app with **absolute privacy** — your data nev
 
 ## 🚀 Let's Build Something
 
-If you're working on:
-- High-scale backend systems that need to stay correct under load
-- Intelligent workflows or agentic AI orchestration
+I'm actively looking for **remote** opportunities. If you're working on:
+- High-performance, scalable applications that stay correct under load
+- Agentic workflows or multi-agent AI orchestration
+- Cross-platform or native apps across web, mobile, and desktop
 - Full-stack features from database to delightful UI
 - Crypto or Web3 products
-- Something that's never been done before
 
 ...I'm interested. Reach out.
 
 ---
 
-**GitHub:** [@sandeep97reddy](https://github.com/sandeep97reddy)  
+**Portfolio:** [my-portfolio-sepia-alpha.vercel.app](https://my-portfolio-sepia-alpha.vercel.app/) · **LinkedIn:** [in/sandeepr12](https://www.linkedin.com/in/sandeepr12/) · **Email:** sandeep.starliteinfo@gmail.com  
 **Vibe:** Building systems that scale. Shipping with confidence. Always learning.
